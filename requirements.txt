@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+opencv-python
+mediapipe
+pyautogui
+numpy
